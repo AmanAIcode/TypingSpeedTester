@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Typing History (Last 10)</h1>
+        <div id="history"></div>
+        <button onclick="window.close()">Close</button>
+    </div>
+    <script>
+        const historyEl = document.getElementById("history");
+        const history = JSON.parse(localStorage.getItem("typingHistory")) || [];
+        if (history.length === 0) {
+            historyEl.innerHTML = "<p>No history found.</p>";
+        } else {
+            history.forEach(item => {
+                const div = document.createElement("div");
+                div.innerHTML = `<b>${item.time}</b> | WPM: ${item.wpm} | Accuracy: ${item.accuracy}% <br>Paragraph: ${item.paragraph} <br>Typed: ${item.typed}<hr>`;
+                historyEl.appendChild(div);
+            });
+        }
+    </script>
+</body>
+</html>

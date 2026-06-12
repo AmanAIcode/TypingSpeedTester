@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Speed Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- OUTER BORDER BOX -->
+<div class="outer-border">
+
+<div class="container">
+
+    <h1>Typing Speed Tester</h1>
+
+    <!-- Name Frame -->
+    <div id="nameFrame" class="row-frame">
+        <label>Your Name:</label>
+        <input type="text" id="username" placeholder="Enter your name">
+    </div>
+
+    <!-- Difficulty Frame -->
+    <div id="difficultyFrame" class="row-frame">
+        <label>Select Difficulty:</label>
+
+        <label class="difficulty-option">
+            <input type="radio" name="difficulty" value="easy" checked> Easy
+        </label>
+        <label class="difficulty-option">
+            <input type="radio" name="difficulty" value="medium"> Medium
+        </label>
+        <label class="difficulty-option">
+            <input type="radio" name="difficulty" value="hard"> Hard
+        </label>
+    </div>
+
+    <!-- Paragraph Box -->
+    <div id="paragraphBox" class="row-frame">
+        <p id="paragraph">Click Start Test to begin…</p>
+    </div>
+
+    <!-- Typing Input -->
+    <textarea id="typingInput" placeholder="Start typing here..." disabled></textarea>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button id="startBtn">Start Test</button>
+        <button id="submitBtn">Submit</button>
+        <button id="resetBtn" class="secondary">Reset</button>
+        <button id="historyBtn" class="secondary">History</button>
+        <button id="themeBtn" class="secondary">Toggle Dark Mode</button>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p id="wpm">WPM: 0</p>
+        <p id="accuracy">Accuracy: 0%</p>
+    </div>
+
+    <!-- Leaderboard -->
+    <div id="leaderboard" class="row-frame">
+        <h3>Best Score</h3>
+        <p id="bestScore">No score yet.</p>
+    </div>
+
+    <!-- History -->
+    <div id="historyBox" class="row-frame" style="display:none;">
+        <h3>Last 10 Attempts</h3>
+        <ul id="historyList"></ul>
+    </div>
+
+</div>
+
+</div> <!-- END OUTER BORDER -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
